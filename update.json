@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 10,
-    "version": "0.6.2",
-    "notes": "Select many downloads at once. Remove from the list, or delete the files too.",
+    "build": 11,
+    "version": "0.6.3",
+    "notes": "New app icon.",
     "force": false,
     "minBuild": 0,
     "setup": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.6.2.exe",
-      "signature": "c9309d95527bcf27979caaa7d9acb5622906557bf593f96eb7033349ca899414ef335dde0e5e636a30803ef21338dce95baf29207fe3e4995e79908e2923bd06",
-      "size": 4442452
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.6.3.exe",
+      "signature": "2b6cb92b50df01fc693887af5837aadc48a5de70652e32f9554a21d0863b7a3a7f55f2fac43c7fa84b9decc32b0b1d18ae99fdec9bd13615fbcb0f0c996adf02",
+      "size": 4608176
     }
   }
 }
