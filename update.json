@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 12,
-    "version": "0.6.4",
-    "notes": "OneDrive ZIP downloads stay in the browser (no more HTTP 405), and the Sahra browser window no longer freezes.",
+    "build": 13,
+    "version": "0.7.0",
+    "notes": "New Night Glass design, the same look as your other Sahra apps.",
     "force": false,
     "minBuild": 0,
     "setup": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.6.4.exe",
-      "signature": "d3cacf100f82d678ce1906edeb7b5f5c3f73373a0d87e9b86bc3938a528d1ca05d53e5ef8fca3d946f3063228cfe2982a2d0398cd0abfd6686c1167e54e71408",
-      "size": 4609952
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.7.0.exe",
+      "signature": "7d6cd56d402da1fed520cf179d10e7b22127337f5e45d08ec922e64938da37dbf66b2394ea817f67804e969ea19a718b6c5768be8245ac8840070a921f0ee706",
+      "size": 4366262
     }
   }
 }
