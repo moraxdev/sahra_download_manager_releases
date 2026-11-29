@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 11,
-    "version": "0.6.3",
-    "notes": "New app icon.",
+    "build": 12,
+    "version": "0.6.4",
+    "notes": "OneDrive ZIP downloads stay in the browser (no more HTTP 405), and the Sahra browser window no longer freezes.",
     "force": false,
     "minBuild": 0,
     "setup": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.6.3.exe",
-      "signature": "2b6cb92b50df01fc693887af5837aadc48a5de70652e32f9554a21d0863b7a3a7f55f2fac43c7fa84b9decc32b0b1d18ae99fdec9bd13615fbcb0f0c996adf02",
-      "size": 4608176
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.6.4.exe",
+      "signature": "d3cacf100f82d678ce1906edeb7b5f5c3f73373a0d87e9b86bc3938a528d1ca05d53e5ef8fca3d946f3063228cfe2982a2d0398cd0abfd6686c1167e54e71408",
+      "size": 4609952
     }
   }
 }
