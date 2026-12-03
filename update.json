@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 13,
-    "version": "0.7.0",
-    "notes": "New Night Glass design, the same look as your other Sahra apps.",
+    "build": 14,
+    "version": "0.8.0",
+    "notes": "Download queue: add many downloads, then Start queue. The folder you pick is remembered.",
     "force": false,
     "minBuild": 0,
     "setup": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.7.0.exe",
-      "signature": "7d6cd56d402da1fed520cf179d10e7b22127337f5e45d08ec922e64938da37dbf66b2394ea817f67804e969ea19a718b6c5768be8245ac8840070a921f0ee706",
-      "size": 4366262
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.8.0.exe",
+      "signature": "2372c53145f993267ec968a972fee89635c51f63c6a9e58523c9c7b2868ad49c11978e770dc820923d66fc182204ce5a90f53587b1bef408e9d9025cf10f0602",
+      "size": 4369401
     }
   }
 }
