@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 14,
-    "version": "0.8.0",
-    "notes": "Download queue: add many downloads, then Start queue. The folder you pick is remembered.",
+    "build": 15,
+    "version": "0.9.0",
+    "notes": "Notifications when downloads finish, automatic retry when the internet drops, a warning for files you already downloaded, and drag and drop links.",
     "force": false,
     "minBuild": 0,
     "setup": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.8.0.exe",
-      "signature": "2372c53145f993267ec968a972fee89635c51f63c6a9e58523c9c7b2868ad49c11978e770dc820923d66fc182204ce5a90f53587b1bef408e9d9025cf10f0602",
-      "size": 4369401
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra_download_manager_releases/main/files/Sahra-Download-Manager-Setup-0.9.0.exe",
+      "signature": "69e7548a8737c8dad03a464ffa196bf8b10b1e726a32b113c9d3b460a6bbe066f57e92071a4b4b205cf8641fc78740c220e9edb8ce070f554ac14f36eff1e801",
+      "size": 4463534
     }
   }
 }
